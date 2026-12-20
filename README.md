@@ -1,5 +1,7 @@
 # The Trade Economy Index
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-levelcfo-trade-economy-index-data-87ef9ecf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-levelcfo-trade-economy-index-data-87ef9ecf)
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21762674.svg)](https://doi.org/10.5281/zenodo.21762674)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-teal.svg)](https://creativecommons.org/licenses/by/4.0/)
 
